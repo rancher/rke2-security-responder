@@ -1,5 +1,5 @@
 # Build stage - using hardened build base similar to RKE2
-FROM rancher/hardened-build-base:v1.27.4b1 AS builder
+FROM rancher/hardened-build-base:v1.27.5b1 AS builder
 
 ARG TARGETARCH
 ARG TAG=dev
